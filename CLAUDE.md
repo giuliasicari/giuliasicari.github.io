@@ -64,7 +64,7 @@ Le pagine in `progetti/` usano percorsi relativi con `../` (es. `../css/style.cs
 - Verificare sempre che non ci sia scroll orizzontale a 375px.
 
 ## Menu
-- Voci, in quest'ordine, uguali su ogni pagina: Lavori, About, Servizi, Contatti.
+- Voci, in quest'ordine, uguali su ogni pagina: Lavori, Su di me (file `about.html`), Servizi, Contatti. "Su di me" al posto di "About" su richiesta di Giulia (5/12/2026: più caldo).
 - Ogni pagina ha il menu due volte: `.nav` (desktop) e `.mobile-menu` (a tutto schermo, sotto i 760px).
   La voce della pagina corrente ha `aria-current="page"` in entrambi.
 
@@ -117,7 +117,7 @@ Stile Behance: guidata dalle immagini, pochissimo testo. Ordine:
   devono vedersi interi anche nella tavola.
 - Sorgenti e prototipi restano fuori dal repo, in `C:\Claude_Folder\portfolio-prototipi\` (repo pubblico).
 - Progetti (3/11/2026). In home, in quest'ordine: FG Albertelli, Il Mannarino, Etjca, Hummus Around,
-  IDNTT Everywhere, FILA Group, Postbiotica (confermato da Giulia). Solo in Lavori: Momento, Al Passo, Zero, Filante, Fittiamo, 2stampe, e in coda i progetti di laurea
+  IDNTT Everywhere, FILA Group, Postbiotica (confermato da Giulia). Solo in Lavori: Momento, Al Passo, Zero, Filante, Fittiamo, 2stampe (apre con il portatile 3/4 linkato al sito; capitoli 01 Il marchio, 02 Il sito, 03 Sui prodotti in griglia piccola a fine pagina; tolti biglietti e payoff aereo; 5/12/2026), Befancyfit (espositore da banco; copertina = foto prodotti velata + logo vettoriale + onda del crowner, 5/12/2026), e in coda i progetti di laurea
   (Politecnico): Chilling at Home, TAAC, Handprint. Da dichiarare come tali: "tesi di laurea per IMETEC", "concept per IKEA".
 - Video nelle pagine progetto (primo esempio: Fittiamo): MP4 senza audio, 5-9 secondi, 540 px di larghezza per i verticali, circa 1 MB,
   con locandina `.jpg` omonima e attributo `data-autoplay`: `js/main.js` li avvia solo quando sono in vista e li lascia fermi con `prefers-reduced-motion`.

@@ -79,7 +79,7 @@ Stile Behance: guidata dalle immagini, pochissimo testo. Ordine:
    verticale, ricostruirlo; ripiego: logo su fondo pieno nel colore del marchio.
 2. **Solo Cliente e Ambito** in piccolo (`.hero-meta`). Niente Ruolo, niente Anno.
 3. **Una sola frase** (`.project-intro`), niente titolo grande: il nome è già nella copertina
-   (l'`<h1>` resta con `.visually-hidden`). Sotto la frase c'è una pausa prima delle tavole, 36svh su telefono e 32svh da 900px (richiesta di Giulia: non appiccicata, ma senza scorrere troppo).
+   (l'`<h1>` resta con `.visually-hidden`). Sotto la frase c'è una pausa prima delle tavole, 18svh su telefono e 16svh da 900px (richiesta di Giulia: non appiccicata, ma senza scorrere troppo; dimezzata il 5/12/2026, prima 36/32svh).
 4. **Tavole** dentro `.flow`: righe `.row` / `.row--2` / `.row--3`; fondo colorato `.stage`; foglio su fondo
    del marchio `.sheet-stage` (es. manifesto impaginato come immagine nello stile del cliente).
 5. Facoltativi: testate di sezione `.section` (solo se aggiungono qualcosa alle immagini) e tavola di sintesi
@@ -117,7 +117,7 @@ Stile Behance: guidata dalle immagini, pochissimo testo. Ordine:
   devono vedersi interi anche nella tavola.
 - Sorgenti e prototipi restano fuori dal repo, in `C:\Claude_Folder\portfolio-prototipi\` (repo pubblico).
 - Progetti (3/11/2026). In home, in quest'ordine: FG Albertelli, Il Mannarino, Etjca, Hummus Around,
-  IDNTT Everywhere, FILA Group, Postbiotica (confermato da Giulia). Solo in Lavori: Momento, Al Passo, Zero, Filante, Fittiamo, 2stampe (apre con il portatile 3/4 linkato al sito; capitoli 01 Il marchio, 02 Il sito, 03 Sui prodotti in griglia piccola a fine pagina; tolti biglietti e payoff aereo; 5/12/2026), Befancyfit (espositore da banco; copertina = foto prodotti velata + logo vettoriale + onda del crowner, 5/12/2026), e in coda i progetti di laurea
+  IDNTT Everywhere, FILA Group, Postbiotica (confermato da Giulia). Solo in Lavori, subito dopo Postbiotica (i più recenti, 5/12/2026): Befancyfit e poi 2stampe; quindi Momento, Al Passo, Zero, Filante, Fittiamo. Befancyfit non va in home (progetto ancora scarno, scelta del 5/12/2026); in Lavori la tavola usa la copertina interna ritagliata a 4:5. Note su 2stampe (apre con il portatile 3/4 linkato al sito; capitoli 01 Il marchio, 02 Il sito, 03 Sui prodotti in griglia piccola a fine pagina; tolti biglietti e payoff aereo; 5/12/2026; copertina interna = foto d’epoca dell’aeroporto come la tavola di Lavori, il poster con gli aerei è stato scartato perché sgranato; link al sito come testo, stile `.site-link` uguale ai link di fine pagina, niente blocco colorato, lo stesso `.site-link` è in fondo a Postbiotica verso postbiotica.com; icone ridotte alle 4 di «Come funziona», tavola 2400×900), Befancyfit (espositore da banco; copertina = foto prodotti velata + logo vettoriale + onda del crowner, 5/12/2026), e in coda i progetti di laurea
   (Politecnico): Chilling at Home, TAAC, Handprint. Da dichiarare come tali: "tesi di laurea per IMETEC", "concept per IKEA".
 - Video nelle pagine progetto (primo esempio: Fittiamo): MP4 senza audio, 5-9 secondi, 540 px di larghezza per i verticali, circa 1 MB,
   con locandina `.jpg` omonima e attributo `data-autoplay`: `js/main.js` li avvia solo quando sono in vista e li lascia fermi con `prefers-reduced-motion`.

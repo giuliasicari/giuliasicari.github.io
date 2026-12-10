@@ -339,6 +339,9 @@ main { animation: page-in 0.8s var(--ease-out) both; }
 .info__link:hover { color: var(--ink); }
 .info__value { color: var(--muted); transition: color 0.3s ease; }
 .info__value:hover { color: var(--ink); }
+/* Link verso l'esterno dentro una voce (es. catalogo 2stampe): bianco, grigio al passaggio */
+.info__out { display: inline-block; margin-top: 10px; transition: color 0.3s ease; }
+.info__out:hover { color: var(--muted); }
 
 @media (min-width: 900px) {
   .info { grid-template-columns: repeat(12, 1fr); gap: 20px; }
@@ -849,20 +852,6 @@ main { animation: page-in 0.8s var(--ease-out) both; }
   .fit-carousel a:first-child { grid-column: auto; }
 }
 
-/* Inviti finali: Instagram e sito */
-.fit-cta { display: grid; gap: 10px; padding-inline: var(--gutter); }
-@media (min-width: 900px) { .fit-cta { grid-template-columns: 1fr 1fr; } }
-.fit-cta__link {
-  display: flex; align-items: center; gap: 16px;
-  padding: clamp(28px, 5vw, 64px) clamp(20px, 3vw, 40px);
-  font-size: clamp(1.25rem, 2.2vw, 2rem); line-height: 1.1; letter-spacing: -0.015em;
-  color: #22302d;
-}
-.fit-cta__link--ig { background: #bbff7d; }
-.fit-cta__link--web { background: #f5f5dc; }
-.fit-cta__arrow { margin-left: auto; transition: transform 0.3s var(--ease-out); }
-.fit-cta__link:hover .fit-cta__arrow { transform: translateX(8px); }
-.flow > .fit-cta { margin-top: clamp(72px, 12vh, 140px); }
 
 /* ---------- Progetto: 2stampe ---------- */
 .project--2stampe { --p-1: #0e414a; --p-2: #efe8df; --p-paper: #efe8df; --p-ink: #0e414a; }
@@ -913,3 +902,6 @@ main { animation: page-in 0.8s var(--ease-out) both; }
 .site-link__arrow { display: inline-block; transition: transform 0.3s var(--ease); }
 .site-link:hover .site-link__title { color: var(--muted); }
 .site-link:hover .site-link__arrow { transform: translateX(6px); }
+.site-link--download:hover .site-link__arrow { transform: translateY(4px); }  /* freccia giù: scarica il curriculum */
+/* Due link affiancati (es. Fittiamo: sito e Instagram); sul telefono uno sotto l'altro */
+.site-links { display: flex; flex-wrap: wrap; justify-content: space-between; }

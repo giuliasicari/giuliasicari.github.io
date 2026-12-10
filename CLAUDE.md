@@ -28,6 +28,7 @@ contatti.html         Frase grande + email, LinkedIn, base
 404.html              Pagina di errore (usa percorsi assoluti "/…")
 progetti/<slug>.html  Una pagina per progetto (modello v2: vedi sotto)
 images/<slug>/        Immagini del progetto: cover.jpg, cover-mobile.jpg e tavole con nomi descrittivi
+curriculum/           PDF del curriculum da scaricare (versione pubblica)
 css/style.css  js/main.js  favicon.svg
 ```
 Le pagine in `progetti/` usano percorsi relativi con `../` (es. `../css/style.css`, `../images/<slug>/cover.jpg`).
@@ -121,7 +122,11 @@ Stile Behance: guidata dalle immagini, pochissimo testo. Ordine:
   (Politecnico): Chilling at Home, TAAC, Handprint. Da dichiarare come tali: "tesi di laurea per IMETEC", "concept per IKEA".
 - Video nelle pagine progetto (primo esempio: Fittiamo): MP4 senza audio, 5-9 secondi, 540 px di larghezza per i verticali, circa 1 MB,
   con locandina `.jpg` omonima e attributo `data-autoplay`: `js/main.js` li avvia solo quando sono in vista e li lascia fermi con `prefers-reduced-motion`.
-  Blocchi Fittiamo: `.reels` (anteprime che rimandano a Instagram), `.fit-carousel`, `.fit-texture`, `.fit-cta` (inviti finali a Instagram e sito).
+  Blocchi Fittiamo: `.reels` (anteprime che rimandano a Instagram), `.fit-carousel`, `.fit-texture`.
+- **Link ai siti dei progetti** (Postbiotica, 2stampe, Fittiamo): sempre `.site-link`, solo testo, in fondo alla pagina dopo le tavole; mai box colorati
+  (richiesta di Giulia, 10/12/2026). Due link insieme: dentro `.site-links`.
+- **Curriculum:** `curriculum/giulia-sicari-curriculum.pdf`, scaricabile da Su di me (in fondo) e Contatti. Nel repo va solo la versione
+  pubblica "web", senza telefono, data di nascita e città.
 - Per aggiungere un progetto: crea `progetti/<slug>.html` sul modello v2 (vedi le pagine esistenti), le immagini
   in `images/<slug>/`, aggiungi pannello in `index.html` (se in home) e tavola in `lavori.html`, e aggiorna il
   "Progetto successivo" del progetto precedente (l'ultimo punta al primo).
@@ -131,7 +136,7 @@ Stile Behance: guidata dalle immagini, pochissimo testo. Ordine:
 - Email: giuliasicari93@gmail.com (footer, menu mobile e `contatti.html`).
 - Servizi: i collaboratori non vengono nominati e i servizi non si distinguono tra "miei" e "del team";
   le reference del team si mandano su richiesta. Pacchetti e prezzi: rimandati a un aggiornamento futuro.
-- Prodotti personalizzati in `servizi.html`: aggiungere il link al catalogo digitale di 2stampe appena è online.
+- Prodotti personalizzati in `servizi.html`: link al catalogo di 2stampe (`.info__out`), aggiunto il 10/12/2026.
 - Contatti: scrivere solo che Giulia lavora da remoto, senza indicare dove si trova.
 - Descrizioni dei progetti da verificare.
 
